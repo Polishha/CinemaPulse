@@ -1,0 +1,13 @@
+review_id,film,created_at,text,label
+1,Northern Lights,2026-11-01,An excellent story and beautiful performances.,positive
+2,Northern Lights,2026-11-02,The dialogue was painfully boring.,negative
+3,Northern Lights,2026-11-04,A wonderful and moving film.,positive
+4,Northern Lights,2026-11-09,I loved every minute of this movie.,positive
+5,Last Horizon,2026-11-01,The plot made no sense at all.,negative
+6,Last Horizon,2026-11-03,A disappointing and predictable sequel.,negative
+7,Last Horizon,2026-11-07,Great cinematography and strong acting.,positive
+8,Last Horizon,2026-11-10,This was a complete waste of time.,negative
+9,City of Echoes,2026-11-02,A surprisingly thoughtful thriller.,positive
+10,City of Echoes,2026-11-05,The ending ruined the entire film.,negative
+11,City of Echoes,2026-11-07,Excellent music and a compelling lead.,positive
+12,City of Echoes,2026-11-10,I enjoyed the clever dialogue.,positive

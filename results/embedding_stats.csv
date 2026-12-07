@@ -1,0 +1,3 @@
+representation,silhouette_cosine,pca_explained_variance
+BERT,0.022064006,0.16764402
+BERT after MLM,0.023527496,0.1926854

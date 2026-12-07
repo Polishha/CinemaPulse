@@ -1,0 +1,4 @@
+jupyterlab
+nbformat
+pandas
+matplotlib

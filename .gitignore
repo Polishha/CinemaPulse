@@ -1,0 +1,15 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.env
+data/
+models/
+output/
+bert_sentiment_work/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz

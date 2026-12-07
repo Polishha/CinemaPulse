@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "model": "google-bert/bert-base-cased",
+  "train_size": 6000,
+  "dev_size": 1000,
+  "test_size": 25000,
+  "train_limit": 6000,
+  "dev_limit": 1000,
+  "max_len": 128,
+  "batch_size": 8,
+  "gradient_accumulation": 2,
+  "mode": "light",
+  "cls_epochs": 1,
+  "mlm_epochs": 1,
+  "lr_cls": 2e-05,
+  "lr_mlm": 2e-05,
+  "svm_C": 0.1,
+  "mlm_dev_loss_before": 2.5086022569522557,
+  "mlm_dev_loss_after": 2.2058904693488457,
+  "test_overlap": 123,
+  "results": {
+    "BERT + Linear SVM": {
+      "accuracy": 0.79732,
+      "precision_macro": 0.7973506942038195,
+      "recall_macro": 0.79732,
+      "f1_macro": 0.7973147694238656
+    },
+    "BERT fine-tuning": {
+      "accuracy": 0.859,
+      "precision_macro": 0.8594889532917922,
+      "recall_macro": 0.859,
+      "f1_macro": 0.8589520389540328
+    },
+    "BERT + MLM + fine-tuning": {
+      "accuracy": 0.85892,
+      "precision_macro": 0.85933539171282,
+      "recall_macro": 0.85892,
+      "f1_macro": 0.858879216093451
+    },
+    "Majority ensemble": {
+      "accuracy": 0.86056,
+      "precision_macro": 0.8609597840408767,
+      "recall_macro": 0.86056,
+      "f1_macro": 0.8605213798206499
+    }
+  }
+}
